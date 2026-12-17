@@ -20,7 +20,7 @@ git clone https://github.com/OneMartDor/py_compile_enc
 ```
 
 ```
-cd /storage/emulated/0/Download/py_compile_enc
+cd /storage/emulated/0/Download/Pyo-Encrypted-main
 ```
 ```
 python encryptdec.py
