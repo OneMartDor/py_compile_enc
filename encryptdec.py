@@ -20,9 +20,7 @@ def boyprint(s):
 
 
 logo = logo = '\n\x1b[1;92m              \n\x1b[1;92m                      \n\x1b[1;96m                        \n\x1b[1;92m     {} {}  {} {}{}{} {}{}{} \n\x1b[1;97m     {} {}  {}   {}     {} \n\x1b[1;93m     {} {}  {}   {}     {}  \n\x1b[1;96m     {} {}  {}   {}     {} \n\x1b[1;94m  {}{}   {}{}    {}     {}  \n\x1b[1;93m                      \n\x1b[1;92m         Jutt Badshah Brand~                       \n\x1b[1;91m-----------------------------------------------\n\x1b[1;97m\xe2\x9e\xa3 Author : Jutt Badshah    \n\x1b[1;97m\xe2\x9e\xa3 Github : https://github.com/SHOOTER-MAKER\n\x1b[1;97m\xe2\x9e\xa3 WP  NO : +923007574310\n\x1b[1;93m-----------------------------------------------\n\n\n_______ __   _ _______  ______ __   __  _____  _______\n |______ | \\  | |       |_____/   \\_/   |_____]    |   \n |______ |  \\_| |_____  |    \\_    |    |          |\n'
-# Yah Di dec , ga bisa buat sc ya makanya decrypt
-# Status Anda Memgemis decrypt awok²
-
+f'__Info__ = "Encrypt By Vindra Di buat Pada tanggal 17-nov-2024"\n'
 def rezaasniff():
     system('clear')
     boyprint(logo)
@@ -32,8 +30,6 @@ def rezaasniff():
     print '\x1b[1;93mEnc Has Been Done File Name jutt-enc.py\x1b[0;97m'
     jutt = open(file).read()
     file = open('jutt-enc.py', 'w')
-    # Yah Di dec , ga bisa buat sc ya makanya decrypt
-    # Status Anda Memgemis decrypt awok²
     file.write('rezaasniff=(\n')
     for i in range(3000):
         file.write('"Rezaa Sniff","Rezaa Sniff","Rezaa Sniff","Rezaa Sniff",\n')
@@ -49,8 +45,6 @@ def rezaasniff():
     jutt8 = marshal.dumps(jutt7)
     jutt9 = repr(jutt8)
     file.write('# ECRYPT BY Rezaa Sniff\n# Follow Github SHOOTER-MAKER\n\n\nimport marshal\nexec marshal.loads(' + jutt9 + ')\n\n\n')
-    # Yah Di dec , ga bisa buat sc ya makanya decrypt
-    # Status Anda Memgemis decrypt awok²
     file.write('rezaasniff=(\n')
     for i in range(3000):
         file.write('"Rezaa Sniff","Rezaa Sniff","Rezaa Sniff","Rezaa Sniff",\n')
@@ -60,6 +54,4 @@ def rezaasniff():
 
 
 if __name__ == '__main__':
-    # Yah Di dec , ga bisa buat sc ya makanya decrypt
-    # Status Anda Memgemis decrypt awok²
     rezaasniff()
