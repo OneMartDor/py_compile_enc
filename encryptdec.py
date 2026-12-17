@@ -32,6 +32,8 @@ def rezaasniff():
     print '\x1b[1;93mEnc Has Been Done File Name jutt-enc.py\x1b[0;97m'
     jutt = open(file).read()
     file = open('jutt-enc.py', 'w')
+    # Yah Di dec , ga bisa buat sc ya makanya decrypt
+    # Status Anda Memgemis decrypt awok²
     file.write('rezaasniff=(\n')
     for i in range(3000):
         file.write('"Rezaa Sniff","Rezaa Sniff","Rezaa Sniff","Rezaa Sniff",\n')
@@ -47,6 +49,8 @@ def rezaasniff():
     jutt8 = marshal.dumps(jutt7)
     jutt9 = repr(jutt8)
     file.write('# ECRYPT BY Rezaa Sniff\n# Follow Github SHOOTER-MAKER\n\n\nimport marshal\nexec marshal.loads(' + jutt9 + ')\n\n\n')
+    # Yah Di dec , ga bisa buat sc ya makanya decrypt
+    # Status Anda Memgemis decrypt awok²
     file.write('rezaasniff=(\n')
     for i in range(3000):
         file.write('"Rezaa Sniff","Rezaa Sniff","Rezaa Sniff","Rezaa Sniff",\n')
