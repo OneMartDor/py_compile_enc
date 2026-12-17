@@ -1,3 +1,6 @@
+# Yah Di dec , ga bisa buat sc ya makanya decrypt
+# Status Anda Memgemis decrypt awok²
+
 rezaasniff=(
 "Rezaa Sniff","Rezaa Sniff","Rezaa Sniff","Rezaa Sniff",
 "Rezaa Sniff","Rezaa Sniff","Rezaa Sniff","Rezaa Sniff",
