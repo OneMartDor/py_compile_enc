@@ -1,22 +1,34 @@
-# INSTALL
+# Pyo-Encrypted
+Script Encrypt/obfuscate with python termux 
+
 ```
-$ pkg update && pkg upgrade
-$ pkg install git
+pkg update && pkg upgrade
 ```
-# DOWNLOAD
+
 ```
-git clone https://github.com/XNSCODE/Obfucated
+pkg install python
 ```
-# MAIN
 ```
-cd Obfucated
-ls
+pkg install python-pip
 ```
-# USAGE py2
+
 ```
-python2 obfucated.py file.py
+pkg install git
 ```
-# USAGE py3
 ```
-python obfucated.py file.py
+git clone https://github.com/OneMartDor/py_compile_enc
+```
+
+```
+cd /storage/emulated/0/Download/py_compile_enc
+```
+```
+python encryptdec.py
+```
+
+```
+input file source > Encrypt buat file yang ngga di enc
+Output File Enc.  > keluaran file dari enc ke folder yang anda mau
+
+Copyright By @VindraGanzz
 ```
