@@ -56,4 +56,6 @@ def rezaasniff():
 
 
 if __name__ == '__main__':
+    # Yah Di dec , ga bisa buat sc ya makanya decrypt
+    # Status Anda Memgemis decrypt awok²
     rezaasniff()
